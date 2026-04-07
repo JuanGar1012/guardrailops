@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: "Aptos", "Segoe UI", sans-serif;
+  background: #05090d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+textarea,
+input,
+button {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(74, 222, 128, 0.24);
+}
+

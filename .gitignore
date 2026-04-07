@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+backend/.ruff_cache/
+backend/.coverage
+backend/data/
+ui/node_modules/
+ui/dist/
+ui/*.tsbuildinfo
+ui/vite.config.js
+ui/vite.config.d.ts
+.env
+*.sqlite3
+*.db
+.DS_Store
